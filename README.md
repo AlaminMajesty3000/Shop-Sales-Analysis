@@ -46,3 +46,11 @@
 
 # \- Data analysis
 
+# 
+
+# \## Project Screenshot
+
+# 
+
+# !\[Sales Results](sales-results.png)
+
